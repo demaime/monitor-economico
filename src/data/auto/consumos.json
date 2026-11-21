@@ -1,7 +1,7 @@
 {
   "descripcion": "Precios promedio GBA de productos seleccionados de la canasta del IPC (INDEC). Generado por scripts/actualizar-datos.mjs — no editar a mano.",
   "fuente": "https://www.indec.gob.ar/ftp/cuadros/economia/sh_ipc_precios_promedio.xls",
-  "actualizado": "2026-11-16T23:40:45.689Z",
+  "actualizado": "2026-11-21T20:49:46.739Z",
   "ultimoMes": "2026-10",
   "series": {
     "kiloPan": {
